@@ -4,6 +4,11 @@ title: 名刺メーカー
 
 # 名刺メーカー
 
+<p class="about-work-links">
+<a class="arrow-link" href="https://meishi-d9i.pages.dev/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 公開サイト</a>
+<a class="arrow-link" href="https://github.com/minnanosaiban/meishi" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+</p>
+
 名刺のPDFを作る、ブラウザだけで動くツールです。エーワンの名刺用紙（51002・51481、A4・10面）にそのまま印刷でき、ラベルのない普通紙や厚紙向けには、はさみで切るための細くて薄い区切り線も入れられます。サーバーはなく、静的ファイルを置いているだけです。**入力した内容も、画像も、QRコードに入れるURLも、自分のパソコンの外に出ません。**
 
 このページは、その仕組みと、作るうえで判断したことの解説です。

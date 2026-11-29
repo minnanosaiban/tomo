@@ -88,6 +88,11 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 <span class="toc-card-title">2ページ表示PDF</span>
 <span class="toc-card-desc">連続2ページを大きく表示。1ページずつ進む操作と書き込み位置</span>
 </a>
+<a href="meishi/" class="toc-card">
+<span class="toc-card-num">10</span>
+<span class="toc-card-title">名刺メーカー</span>
+<span class="toc-card-desc">エーワンA4・10面に合わせた名刺PDFを作る（ブラウザ内で完結）</span>
+</a>
 </div>
 
 <p class="toc-phase-label"><i class="fa-solid fa-layer-group"></i> ウェブサイト</p>

@@ -19,11 +19,11 @@ seo_title: ENEOS（エネオス）通報裁判の記録サイトの作り方｜�
 
 ```
 docs/
-  index.md, agm/, trial2021/, trial2024/, pdf/, about/, styleguide/   ページ（フォルダ/index.md 形式）
+  index.md, agm/, trial2021/, trial2024/, trial2025/（公開準備中）, .trial2026/（非公開）, pdf/, about/, styleguide/   ページ（フォルダ/index.md 形式）
   trial2024/md/*.md.txt        書面の本文（1書面1ファイル）
   trial2024/.parts/*.md.txt    取り込み専用の部品（公開しない）
   pdf/                         裁判文書のPDF（ファイル名に区分・日付・書面名）
-  css/                         01-color … 14-doc-accordion（番号順）
+  css/                         01-site-color … 14-doc-accordion（番号順）、shared/（4サイト共通）
   js/                          custom.js・doc-accordion.js・lightbox.js・qa-carousel.js
   vendor/glightbox/            画像拡大（同梱）
 overrides/
@@ -55,7 +55,7 @@ Zensical は MkDocs/Material と互換を目指していますが、2026年9月�
 
 ### 1. 提訴年ごとのタブのドロップダウン
 
-Zensical の既定のタブ部品は、子ページが複数あっても最初の1件だけをリンクにして、残りをタブバーから消します。「裁判文書公開」の下に「2024年提訴」「2021年提訴」を並べたかったので、`overrides/partials/tabs-item.html` を上書きし、**子が2件以上のときだけドロップダウンを描く**分岐を足しました。
+Zensical の既定のタブ部品は、子ページが複数あっても最初の1件だけをリンクにして、残りをタブバーから消します。「訴訟資料公開」の下に「2025年……」「2024年提訴」「2021年提訴」を並べたかったので、`overrides/partials/tabs-item.html` を上書きし、**子が2件以上のときだけドロップダウンを描く**分岐を足しました。
 
 開閉は、独自のJSではなく、HTML標準の `<details>/<summary>` にしています。最初は独自のクリック処理で作りましたが、開発機のブラウザでは動いても、利用者の実機の Chrome では反応しないことがあり、原因を特定できませんでした。ブラウザが開閉を担う標準の部品に切り替えると、JSが効かなくても「開く」「ページに移動する」という核心の動作は保たれます。`custom.js` が補うのは、他のドロップダウンを閉じる、外側のクリックで閉じる、の2点だけです。
 
@@ -113,13 +113,13 @@ PDFは `scripts/add_pdf.py` で `docs/pdf/` に入れます。
 - **`<title>` と見出しを分ける**：front matter の `seo_title` がそのまま `<title>` になります（検索語を先頭に置く）。`title` はヘッダーの表示と `og:title` 用です（`overrides/main.html`）
 - **転送ページ**：GitHub Pages ではサーバー側の301が使えないので、front matter の `redirect_to` から、`meta refresh` とJSで転送します。JS側は `location.hash` を引き継ぐので、旧URLのアンカー付きの共有リンクも、正しい書面が開いた状態の新URLに着地します。転送ページには `noindex` を付けます
 - **`robots: noindex, nofollow`**：見本帳などを検索結果に出さないための指定です
-- **Googlebot はHTMLの先頭 2MB まで読む**ので、裁判文書ページの大きさ（約860KB）を記録し、2MB に近づいたらページを分けるルールにしています
+- **Googlebot はHTMLの先頭 2MB まで読む**ので、裁判文書ページの大きさ（約880KB、2026年12月時点）を記録し、2MB に近づいたらページを分けるルールにしています
 
 ### 8. 公開の自動化
 
 `deploy.bat` は、①ビルドして失敗なら止める、②コミットして push（失敗したら最大3回、2回目からは HTTP/1.1）、③GitHub Actions の完了を待つ、④検索エンジンへ通知（IndexNow）の順です。
 
-- **`wait_deploy.ps1`**：GitHub Pages は、最後のステップで止まることがあります。240秒たっても終わらなければ、**実行を取り消して1回だけ自動で再実行**します。その間、サイトは前の版のまま公開されています。終了コードは、成功が0、失敗が1、再実行しても終わらないが2、確認できなかった（`gh` 未導入・未ログインなど）が3です。確認できなかったときは、IndexNow を送りません
+- **`wait_deploy.ps1`**：GitHub Pages は、最後のステップで止まることがあります。240秒たっても終わらないとき、または失敗したときは、**実行を取り消して（失敗なら）1回だけ自動で再実行**します。その間、サイトは前の版のまま公開されています。終了コードは、成功が0、失敗（再実行後も失敗）が1、再実行しても終わらないが2、確認できなかった（`gh` 未導入・未ログインなど）が3です。確認できなかったときは、IndexNow を送りません
 - **IndexNow**：ビルドで作ったサイトマップの全URLを、Bing などへ1回のリクエストで通知します。キーのファイルは `/hotline/` の下にあるので、`keyLocation` の指定が要ります
 - **Actions の環境は固定**：Python のパッケージは全部バージョンを固定（`pip freeze`）し、`ubuntu-latest` の代わりに `ubuntu-24.04` を指定しています。手元で確かめたビルドと、公開のビルドを同じにするためです
 
@@ -127,12 +127,12 @@ PDFは `scripts/add_pdf.py` で `docs/pdf/` に入れます。
 
 - `docs/trial2024/index.md` は、書面を増やすとHTMLが大きくなります。2MB に近づいたらページを分ける必要があります
 - 非公開にした提訴年のページは `docs/.trial2026/` にあります。公開に戻すときは `docs/trial2026/` へ戻します。戻し忘れると、PDF一覧の「本文」リンクだけが黙って抜けます
-- Zensical は新しく、仕様が変わる可能性があります。そのため `requirements-mkdocs.txt` に、MkDocs + Material でビルドする予備の手順を残しています。ただし Material for MkDocs は2026年11月に保守が終わります
+- Zensical は新しく、仕様が変わる可能性があります。そのため `requirements-mkdocs.txt` に、MkDocs + Material でビルドする予備の手順を残しています。ただし Material for MkDocs は2026年11月に保守が終わりました
 - `**強調**` が全角の句読点・括弧に隣接すると、Zensical では強調にならないことがあります。そういう箇所は `<strong>` と書いています
 
 ## デザインシステム
 
-サイトの見た目は、`docs/css/` の番号つきのCSS（`01-color` → `14-doc-accordion`）に分けて置いています。**部品の一覧と使い方は、リポジトリの `DESIGN_SYSTEM.md` を正本**とし、全部品を実物と同じマークアップで並べた見本帳（`styleguide/`）で、変更後に見た目を一画面で確認します。
+サイトの見た目は、`docs/css/` の番号つきのCSS（`01-site-color` → `14-doc-accordion`）に分けて置いています。**部品の一覧と使い方は、リポジトリの `DESIGN_SYSTEM.md` を正本**とし、全部品を実物と同じマークアップで並べた見本帳（`styleguide/`）で、変更後に見た目を一画面で確認します。
 
 ### 方針
 
@@ -141,7 +141,7 @@ PDFは `scripts/add_pdf.py` で `docs/pdf/` に入れます。
 - **装飾は無彩色寄り**。青（メイン）と、赤（警告）以外の色はほとんど使わない。ENEOSのブランド色の橙は、ロゴ文字だけに使う特別色
 - **ライト／ダークの両方で読める**ことを、色を決める条件にする
 
-### 色（`01-color.css`）
+### 色（`01-site-color.css`）
 
 実際に使う色だけを定義します。使っていない色は削除しました（値のメモは別に退避）。ライトとダークで、同じ名前のトークンに別の値を入れます。
 

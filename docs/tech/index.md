@@ -83,13 +83,8 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 <span class="toc-card-title">スライド動画メーカー</span>
 <span class="toc-card-desc">画像・PDFからX向けのMP4を作る（ブラウザ内で完結）</span>
 </a>
-<a href="pdf-reader/" class="toc-card">
-<span class="toc-card-num">09</span>
-<span class="toc-card-title">2ページ表示PDF</span>
-<span class="toc-card-desc">連続2ページを大きく表示。1ページずつ進む操作と書き込み位置</span>
-</a>
 <a href="meishi/" class="toc-card">
-<span class="toc-card-num">10</span>
+<span class="toc-card-num">09</span>
 <span class="toc-card-title">傍聴名刺</span>
 <span class="toc-card-desc">QRコードを載せた名刺を、A4・10面のPDFにする（ブラウザ内で完結）</span>
 </a>

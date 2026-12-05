@@ -90,8 +90,8 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 </a>
 <a href="meishi/" class="toc-card">
 <span class="toc-card-num">10</span>
-<span class="toc-card-title">名刺メーカー</span>
-<span class="toc-card-desc">エーワンA4・10面に合わせた名刺PDFを作る（ブラウザ内で完結）</span>
+<span class="toc-card-title">傍聴名刺</span>
+<span class="toc-card-desc">QRコードを載せた名刺を、A4・10面のPDFにする（ブラウザ内で完結）</span>
 </a>
 </div>
 

@@ -203,13 +203,13 @@ X（旧Twitter）の投稿を後から確認できる形で保存・整理する
 </div>
 
 <div class="about-work width-40" markdown>
-<p class="about-work-title"><span class="about-work-no">10</span><a class="work-link" href="https://meishi-d9i.pages.dev/" target="_blank" rel="noopener">名刺メーカー</a> <a class="gh-link" aria-label="開く" href="https://meishi-d9i.pages.dev/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
+<p class="about-work-title"><span class="about-work-no">10</span><a class="work-link" href="https://meishi-d9i.pages.dev/" target="_blank" rel="noopener">傍聴名刺</a> <a class="gh-link" aria-label="開く" href="https://meishi-d9i.pages.dev/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
 <p class="about-work-links">
 <a class="arrow-link" href="tech/meishi/"><i class="bi bi-tools"></i> 技術解説</a>
 <a class="arrow-link" href="https://github.com/minnanosaiban/meishi" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
 </p>
 <p>
-エーワンの名刺用紙（51002・51481、A4・10面）に印刷できる、名刺のPDFを作るツールです。LINEのQRコードを載せる、裏面に自己紹介を置く、ラベルがない時は切り取り線を入れる、といった使い方ができます。処理はすべてブラウザ内で完結し、外部送信はありません。
+傍聴で出会った人に、自分を覚えてもらうための名刺を作るツールです。LINEやSNSのQRコードを1つ大きく、または2〜3つ並べて載せられ、裏面は自己紹介かQRコードを選べます。A4・10面の印刷用PDFにして、エーワンの名刺用紙などに印刷できます。処理はすべてブラウザ内で完結し、外部送信はありません。
 </p>
 <p class="fig-meta">使用技術：JavaScript・Canvas・qrcode-generator（Cloudflare Pages）</p>
 </div>

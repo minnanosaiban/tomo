@@ -84,6 +84,7 @@ TOEIC対策向けの、英文を学ぶアプリです。英文を表のように
 <div class="about-work width-40" markdown>
 <p class="about-work-title"><span class="about-work-no">06</span><a class="work-link" href="https://minnanosaiban.github.io/oil-power-map/" target="_blank" rel="noopener">製油所・油槽所・火力発電所マップ</a> <a class="gh-link" aria-label="開く" href="https://minnanosaiban.github.io/oil-power-map/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
 <p class="about-work-links">
+<a class="arrow-link" href="tech/oil-power-map/"><i class="bi bi-tools"></i> 技術解説</a>
 <a class="arrow-link" href="https://github.com/minnanosaiban/oil-power-map" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
 </p>
 <p>

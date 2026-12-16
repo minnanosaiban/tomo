@@ -34,6 +34,11 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 <span class="toc-card-title">英語ノート</span>
 <span class="toc-card-desc">英文のそばから、Markdown の解説を開く。暗号化同期つき</span>
 </a>
+<a href="oil-power-map/" class="toc-card">
+<span class="toc-card-num">06</span>
+<span class="toc-card-title">製油所・油槽所・火力発電所マップ</span>
+<span class="toc-card-desc">燃料の拠点と火力発電所を重ねて見る地図</span>
+</a>
 </div>
 
 <p class="toc-phase-label"><i class="fa-solid fa-layer-group"></i> ツール</p>

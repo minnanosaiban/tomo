@@ -26,6 +26,7 @@
 | 傍聴名刺 | [`meishi.md`](docs/tech/meishi.md) |
 | Xスクショ管理ツール | [`screenshot-x.md`](docs/tech/screenshot-x.md)（準備中） |
 | 応援傍聴ナビ | [`court-calendar.md`](docs/tech/court-calendar.md) |
+| 製油所・油槽所・火力発電所マップ | [`oil-power-map.md`](docs/tech/oil-power-map.md) |
 | 内部通報制度をめぐる裁判記録 | [`hotline.md`](docs/tech/hotline.md) |
 | ウェブサイトデザイン | [`web-design.md`](docs/tech/web-design.md) |
 | 有報ナビ | [`stock-analysis.md`](docs/tech/stock-analysis.md) |

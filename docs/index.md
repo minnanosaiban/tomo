@@ -88,7 +88,7 @@ TOEIC対策向けの、英文を学ぶアプリです。英文を表のように
 <a class="arrow-link" href="https://github.com/minnanosaiban/oil-power-map" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
 </p>
 <p>
-日本の製油所、油槽所、火力発電所を重ねて見られる地図です（試作版）。種類ごとに表示を切り替えられ、発電所からは最寄りの製油所までの直線距離がわかります。油槽所と火力発電所は一部のみの掲載です。
+日本の製油所、油槽所、火力発電所を重ねて見られる地図です（試作版）。種類ごとに表示を切り替えられ、発電所からは最寄りの製油所までの直線距離がわかります。火力発電所は Global Energy Monitor のデータを使い、出力の大きさや状態もわかります。油槽所は一部のみの掲載です。
 </p>
 <p class="fig-meta">使用技術：JavaScript・Leaflet・地理院タイル（GitHub Pages）</p>
 </div>

@@ -39,6 +39,11 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 <span class="toc-card-title">製油所・油槽所・火力発電所マップ</span>
 <span class="toc-card-desc">燃料の拠点と火力発電所を重ねて見る地図</span>
 </a>
+<a href="dcf-analysis/" class="toc-card">
+<span class="toc-card-num">07</span>
+<span class="toc-card-title">DCF分析アプリ</span>
+<span class="toc-card-desc">有報の財務データから理論株価の幅を見る</span>
+</a>
 </div>
 
 <p class="toc-phase-label"><i class="fa-solid fa-layer-group"></i> ツール</p>

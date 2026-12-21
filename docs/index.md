@@ -93,6 +93,18 @@ TOEIC対策向けの、英文を学ぶアプリです。英文を表のように
 <p class="fig-meta">使用技術：JavaScript・Leaflet・地理院タイル（GitHub Pages）</p>
 </div>
 
+<div class="about-work width-40" markdown>
+<p class="about-work-title"><span class="about-work-no">07</span><a class="work-link" href="https://minnanosaiban.github.io/dcf-analysis/" target="_blank" rel="noopener">DCF分析アプリ</a> <a class="gh-link" aria-label="開く" href="https://minnanosaiban.github.io/dcf-analysis/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
+<p class="about-work-links">
+<a class="arrow-link" href="tech/dcf-analysis/"><i class="bi bi-tools"></i> 技術解説</a>
+<a class="arrow-link" href="https://github.com/minnanosaiban/dcf-analysis" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+</p>
+<p>
+有価証券報告書の財務データをもとに、DCF法で企業価値と理論株価を分析できる公開サイトです。約3,600社を選べ、株価データは利用者が自分で取り込みます。推定値は1つに決めず、3つのシナリオ・感応度分析・逆算DCFで幅を持たせて評価します。計算結果は入力した前提に依存し、投資助言ではありません。
+</p>
+<p class="fig-meta">使用技術：TypeScript・React・Vite・Recharts・Python（GitHub Pages）</p>
+</div>
+
 <p class="about-sec-title width-40">ツール</p>
 
 <div class="about-work width-40" markdown>

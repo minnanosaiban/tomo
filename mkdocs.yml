@@ -19,6 +19,7 @@ nav:
           - 英語の音の聞き比べアプリ: tech/eng-sound.md
           - 英語ノート: tech/eng-note.md
           - 製油所・油槽所・火力発電所マップ: tech/oil-power-map.md
+          - DCF分析アプリ: tech/dcf-analysis.md
       - ツール:
           - PDFツール: tech/pdf-tools.md
           - サイドノート作成: tech/sidenote.md

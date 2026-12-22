@@ -46,8 +46,8 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 </a>
 <a href="sequence-diagram/" class="toc-card">
 <span class="toc-card-num">08</span>
-<span class="toc-card-title">組織間タイムライン＋対応策評価</span>
-<span class="toc-card-desc">やり取りのシーケンス図と、対応策の重み付け評価</span>
+<span class="toc-card-title">SCMマネジメントツール</span>
+<span class="toc-card-desc">組織間のやり取りをシーケンス図で追う</span>
 </a>
 </div>
 

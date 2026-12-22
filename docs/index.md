@@ -106,12 +106,12 @@ TOEIC対策向けの、英文を学ぶアプリです。英文を表のように
 </div>
 
 <div class="about-work width-40" markdown>
-<p class="about-work-title"><span class="about-work-no">08</span><a class="work-link" href="https://sequence-diagram-a.pages.dev/" target="_blank" rel="noopener">組織間タイムライン＋対応策評価</a> <a class="gh-link" aria-label="開く" href="https://sequence-diagram-a.pages.dev/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
+<p class="about-work-title"><span class="about-work-no">08</span><a class="work-link" href="https://sequence-diagram-a.pages.dev/" target="_blank" rel="noopener">SCMマネジメントツール</a> <a class="gh-link" aria-label="開く" href="https://sequence-diagram-a.pages.dev/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
 <p class="about-work-links">
 <a class="arrow-link" href="tech/sequence-diagram/"><i class="bi bi-tools"></i> 技術解説</a>
 </p>
 <p>
-問題が起きたときの組織間のやり取りをシーケンス図にし、対応策を重み付けした基準で比べる試作アプリです。許可したメールアドレスの人だけがログインできます。ダミー・一般情報専用です。
+受注から納入、問題への対応まで、組織間のやり取りをシーケンス図で追う試作アプリです。許可したメールアドレスの人だけがログインできます。ダミー・一般情報専用です。
 </p>
 <p class="fig-meta">使用技術：TypeScript・React・Vite・SVG（Cloudflare Pages・Functions・D1・R2・Access）</p>
 </div>

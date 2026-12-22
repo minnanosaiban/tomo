@@ -20,6 +20,7 @@ nav:
           - 英語ノート: tech/eng-note.md
           - 製油所・油槽所・火力発電所マップ: tech/oil-power-map.md
           - DCF分析アプリ: tech/dcf-analysis.md
+          - 組織間タイムライン＋対応策評価: tech/sequence-diagram.md
       - ツール:
           - PDFツール: tech/pdf-tools.md
           - サイドノート作成: tech/sidenote.md

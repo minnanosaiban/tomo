@@ -31,6 +31,7 @@
 | ウェブサイトデザイン | [`web-design.md`](docs/tech/web-design.md) |
 | 有報ナビ | [`stock-analysis.md`](docs/tech/stock-analysis.md) |
 | DCF分析アプリ | [`dcf-analysis.md`](docs/tech/dcf-analysis.md) |
+| 組織間タイムライン＋対応策評価 | [`sequence-diagram.md`](docs/tech/sequence-diagram.md) |
 | E資格 動く数式ノート | [`e-shikaku.md`](docs/tech/e-shikaku.md) |
 
 解説の図は、[RelaGrid](https://minnanosaiban.github.io/relagrid/) で描いたものが多くあります。図の元になった記述（DSL）は、RelaGrid リポジトリの `examples/` にあります（`docs/img/` のSVGと対応）。

@@ -44,6 +44,11 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 <span class="toc-card-title">DCF分析アプリ</span>
 <span class="toc-card-desc">有報の財務データから理論株価の幅を見る</span>
 </a>
+<a href="sequence-diagram/" class="toc-card">
+<span class="toc-card-num">08</span>
+<span class="toc-card-title">組織間タイムライン＋対応策評価</span>
+<span class="toc-card-desc">やり取りのシーケンス図と、対応策の重み付け評価</span>
+</a>
 </div>
 
 <p class="toc-phase-label"><i class="fa-solid fa-layer-group"></i> ツール</p>

@@ -24,6 +24,7 @@
 | スクショPDF化 | [`screenshot-pdf.md`](docs/tech/screenshot-pdf.md) |
 | スライド動画メーカー | [`slide-video.md`](docs/tech/slide-video.md) |
 | 傍聴名刺 | [`meishi.md`](docs/tech/meishi.md) |
+| シーケンス図メーカー | [`sequence-maker.md`](docs/tech/sequence-maker.md) |
 | Xスクショ管理ツール | [`screenshot-x.md`](docs/tech/screenshot-x.md)（準備中） |
 | 応援傍聴ナビ | [`court-calendar.md`](docs/tech/court-calendar.md) |
 | 製油所・油槽所・火力発電所マップ | [`oil-power-map.md`](docs/tech/oil-power-map.md) |

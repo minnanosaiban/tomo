@@ -98,6 +98,11 @@ description: 運営者が作ったアプリ・ツール・ウェブサイトの�
 <span class="toc-card-title">傍聴名刺</span>
 <span class="toc-card-desc">QRコードを載せた名刺を、A4・10面のPDFにする（ブラウザ内で完結）</span>
 </a>
+<a href="sequence-maker/" class="toc-card">
+<span class="toc-card-num">10</span>
+<span class="toc-card-title">シーケンス図メーカー</span>
+<span class="toc-card-desc">誰が誰に何をしたかを時系列の図にする（ブラウザ内で完結）</span>
+</a>
 </div>
 
 <p class="toc-phase-label"><i class="fa-solid fa-layer-group"></i> ウェブサイト</p>

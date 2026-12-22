@@ -225,6 +225,18 @@ X（旧Twitter）の投稿を後から確認できる形で保存・整理する
 <p class="fig-meta">使用技術：JavaScript・Canvas・qrcode-generator（Cloudflare Pages）</p>
 </div>
 
+<div class="about-work width-40" markdown>
+<p class="about-work-title"><span class="about-work-no">10</span><a class="work-link" href="https://minnanosaiban.github.io/sequence-maker/" target="_blank" rel="noopener">シーケンス図メーカー</a> <a class="gh-link" aria-label="開く" href="https://minnanosaiban.github.io/sequence-maker/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i></a></p>
+<p class="about-work-links">
+<a class="arrow-link" href="tech/sequence-maker/"><i class="bi bi-tools"></i> 技術解説</a>
+<a class="arrow-link" href="https://github.com/minnanosaiban/sequence-maker" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+</p>
+<p>
+テキストか入力欄で、誰が誰に何をしたかを時系列の図にするツールです。SVG・PNGで書き出せます。例として、グループ会社の相談窓口をめぐるイビデン事件の図を読み込めます。処理はすべてブラウザ内で完結し、外部送信はありません。
+</p>
+<p class="fig-meta">使用技術：JavaScript・SVG（GitHub Pages）</p>
+</div>
+
 <p class="about-sec-title width-40">ウェブサイト</p>
 
 <div class="about-work width-40" markdown>
